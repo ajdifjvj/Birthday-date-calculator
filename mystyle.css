@@ -1,0 +1,10 @@
+* {
+    	font-size:40px;
+	background-color: Plum ;
+    	text-align: center;
+}
+#submit:hover{
+		Background-color:gray;
+		color:white;
+}
+#dob{background-color:white;}
